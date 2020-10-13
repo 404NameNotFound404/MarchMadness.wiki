@@ -5,6 +5,7 @@ Authors: Anna Nguyen, Katie Mendel, Andrew Heroux, Nathan Drees, Mia Li
 
 ## III. Goals and Non-goals
 ### Goals
+Write a program that rank college basketball teams using the outcomes from past games.
 
 ### Non-goals
 
@@ -16,12 +17,7 @@ Authors: Anna Nguyen, Katie Mendel, Andrew Heroux, Nathan Drees, Mia Li
 
 
 ## VI. Alternative Solutions 
-a. Java versus Python
-> Cons: 
-> > * Would not gain new skills in python  
-> Pros: 
-> > * More familiar with Java compared to Python 
-> > * Can include more capabilities within a shorter amount of time   
+
 
 ## VII. Impact of the project
 
