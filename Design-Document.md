@@ -6,11 +6,12 @@ The purpose of this project is to design a system of ranking teams based on the 
 ## III. Goals and Non-goals
 ### Goals
 * Rank college basketball teams using the outcomes from past games.
-* Can provide meaningful comparisons even between teams that have not played each other.
-
+* Provide meaningful comparisons even between teams that have not played each other.
+* Read information from csv files.
 
 ### Non-goals
-* 
+* Create a system that can predict scores for any two teams that play against each other.
+* Take into consideration information not included in the csv file.
 
 ## IV. Milestones
 1. Start date
@@ -49,7 +50,11 @@ b. Choice to use NumPy
 + When I am doing the March Madness project, I only want to have to use one library so that the code is less dependent on external third parties 
 
 ## VIII. Open Questions
-* 
+* Should we take into consideration the home field advantage of a team? 
+* Should we weight games later in the season as more important?
+* How can we evaluate the success of our ranking scheme?
+* How will test-driven development impact the quality of our final product?
+* Will using python result in a slower pace of work because we are unfamiliar?
 
 ## IX. Detailed Scoping and Timeline
 * Start date – October 8th, 2020 
