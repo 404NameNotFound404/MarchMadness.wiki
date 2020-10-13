@@ -48,9 +48,6 @@ b. Choice to use NumPy
 + When I am doing matrix multiplication, I want an easy to use function that is intuitive so that team members who do not understand the math behind Massey fully can still participate in writing the code 
 + When I am doing the March Madness project, I only want to have to use one library so that the code is less dependent on external third parties 
 
-## VII. Impact of the project
-* 
-
 ## VIII. Open Questions
 * 
 
