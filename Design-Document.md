@@ -67,6 +67,6 @@ b. Choice to use NumPy
     * Create tests for methods in class diagram
     * Implement the class diagram
     * Verify that tests are complete
-    * Update documentation throughout using Docstrings
+    * Update documentation throughout development using Docstrings
 * Delivery - October 22nd, 2020
     * Prepare and practice presentation
