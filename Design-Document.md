@@ -13,12 +13,17 @@ The purpose of this project is to design a system of ranking teams based on the 
 * 
 
 ## IV. Milestone
-* Start date – October 8th, 2020 
-* Design decisions - October 12th, 2020
-* Prototypes - October 13th, 2020
-* Design documents - October 14th, 2020
-* Final implementation - October 19th, 2020
-* Delivery - October 22nd, 2020
+1. Start date
+
+2. Design decisions
+
+3. Prototypes
+
+4. Design documents
+
+5. Final implementation
+
+6. Delivery
 
 ## V. Solution
 a. Class diagram in Lucid Chart: in repo
@@ -50,3 +55,21 @@ b. Choice to use NumPy
 * 
 
 ## IX. Detailed Scoping and Timeline
+* Start date – October 8th, 2020 
+    * Read and understand Massey Method white paper
+* Design decisions - October 12th, 2020
+    * Job stories on IDE, language and tools
+* Prototypes - October 13th, 2020
+    * Create data collection and processing script
+    * Create Massey Method script for example in white paper
+* Design documents - October 14th, 2020
+    * Create wiki page
+    * Create class diagram
+    * Complete design document
+* Final implementation - October 19th, 2020
+    * Create tests for methods in class diagram
+    * Implement the class diagram
+    * Verify that tests are complete
+    * Update documentation throughout using Docstrings
+* Delivery - October 22nd, 2020
+    * Prepare and practice presentation
