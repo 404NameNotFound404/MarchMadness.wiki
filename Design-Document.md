@@ -15,11 +15,11 @@ The purpose of this project is to design a system of ranking teams based on the 
 ## IV. Milestones
 1. Start date
 
-2. Design decisions
+2. Design decisions complete
 
 3. Prototypes
 
-4. Design documents
+4. Design documents prepared
 
 5. Final implementation
 
