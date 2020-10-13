@@ -12,7 +12,7 @@ The purpose of this project is to design a system of ranking teams based on the 
 ### Non-goals
 * 
 
-## IV. Milestone
+## IV. Milestones
 1. Start date
 
 2. Design decisions
