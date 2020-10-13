@@ -5,7 +5,9 @@ The purpose of this project is to design a system of ranking teams based on the 
 
 ## III. Goals and Non-goals
 ### Goals
-* 
+* Rank college basketball teams using the outcomes from past games.
+* Can provide meaningful comparisons even between teams that have not played each other.
+
 
 ### Non-goals
 * 
