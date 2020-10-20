@@ -11,4 +11,4 @@
 
 * As a team member, I want to have a defined style convention that the team agrees upon, so that we can have uniform code that is easily understandable.
 
-## Refined user stories
+## Refined stories
