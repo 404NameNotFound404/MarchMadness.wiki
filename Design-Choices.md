@@ -27,7 +27,7 @@
 - Z3
  
 ## IDE 
-- **Visual studio code **
+- **Visual studio code**
 - AWS Cloud9 
 - Eclipse – Python add on 
 - **SubLime**
