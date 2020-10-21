@@ -1,1 +1,1 @@
-![](https://github.com/404NameNotFound404/MarchMadness/blob/main/misc-files/Screen%20Shot%202020-10-18%20at%206.40.47%20PM.png)
+![](https://github.com/404NameNotFound404/MarchMadness/blob/main/misc/Screen%20Shot%202020-10-18%20at%206.40.47%20PM.png)
