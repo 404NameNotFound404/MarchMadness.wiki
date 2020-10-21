@@ -22,7 +22,7 @@
     - Task: Create all prototypes and final products in python
     - Task: Identify and use python libraries for testing and 
     - Task: Learn common and apply coding conventions in python
-- Story: As a developer, I want to work on creating a positive team environment
+- Story: As a developer, I want to work on creating a positive team environment so that we can create an even better project
     - Task: Have a team dinner
     - Task: Use the slack channel regularly
     - Task: Split tasks between team members, taking into consideration acknowledging different levels of interest and skill
