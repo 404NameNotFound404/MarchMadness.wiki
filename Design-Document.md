@@ -28,7 +28,7 @@ The purpose of this project is to design a system of ranking teams based on the 
 
 ## V. Solution
 a. Class diagram in Lucid Chart: in repo
-
+![](https://github.com/404NameNotFound404/MarchMadness/blob/main/misc/Screen%20Shot%202020-10-13%20at%2012.50.48%20PM.png)
 b. Description
 + Read game information from csv file
 + Construct matrices based on Massey Method
